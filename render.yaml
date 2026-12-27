@@ -1,21 +1,10 @@
-# Render Blueprint for the Node backend and PostgreSQL database. Review database retention/pricing in your Render dashboard.
 services:
   - type: web
-    name: foglabs-web
+    name: discord-soundboard
     runtime: node
     plan: free
     buildCommand: npm install
-    startCommand: npm start
-    healthCheckPath: /health
+    startCommand: node server.js
     envVars:
-      - key: NODE_ENV
-        value: production
-      - key: DATABASE_URL
-        fromDatabase:
-          name: foglabs-db
-          property: connectionString
-databases:
-  - name: foglabs-db
-    databaseName: foglabs
-    user: foglabs
-    plan: free
+      - key: PORT
+        value: 3100
