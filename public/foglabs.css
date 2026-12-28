@@ -58,3 +58,18 @@ body{background:linear-gradient(180deg,#0c131b 0%,#080d13 58%,#090f16 100%);colo
 .site-footer>p,.site-footer>small{color:#8495a5}
 .footer-links{color:#a6b5c3}
 @media(prefers-reduced-motion:no-preference){.button,.project-card{transition:transform .18s ease,border-color .18s ease,background .18s ease}}
+
+
+/* FOG LABS — REFINED ROUNDED COMPONENTS */
+.nav-vybex{border-radius:13px}
+.eyebrow{border-radius:999px}
+.button{border-radius:14px}
+.art-label{border-radius:12px}
+.principle{border-radius:18px}
+.project-card{border-radius:20px}
+.project-icon{border-radius:15px}
+.project-icon img{border-radius:11px}
+.status-soon{border-radius:999px}
+.closing-banner{border-radius:22px}
+.fog-modal-card{border-radius:26px}
+@media(max-width:660px){.project-card{border-radius:18px}.closing-banner{border-radius:19px}.button{border-radius:13px}}

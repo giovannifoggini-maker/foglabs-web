@@ -150,3 +150,10 @@ body{background:linear-gradient(180deg,#0b121a 0%,#080d13 100%);color:var(--text
 .edit{border-color:#526d83;background:#1a2936}
 .fx-mode .card{box-shadow:0 0 0 1px rgba(103, 158, 198,.26),0 8px 22px rgba(0, 0, 0,.24)}
 input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid #78add3;outline-offset:2px}
+
+
+/* VYBEX — CONSISTENT SOFT CORNERS */
+.ghost,.secondary,.primary,.tab,.main-tab{border-radius:13px}
+.email-gate,.statusbar,.main-tabs,.card,.deck,.mix,.radio,.discord-panel{border-radius:18px}
+.email-gate input,.search,select,.discord-fields input{border-radius:12px}
+.edit,.key,.combo{border-radius:10px}

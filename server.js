@@ -67,7 +67,7 @@ function cookie(sid){return `dsb_session=${sid}; Path=/; HttpOnly; SameSite=Lax`
 function requireAuth(req,res){const user=sessionUser(req);if(!user){send(res,401,{error:"not_authenticated"});return null}return user}
 function safeName(v,fallback="Uploaded sound"){return String(v||fallback).replace(/[\\/:*?"<>|]/g," ").trim().slice(0,60)||fallback}
 function publicSound(s){return {...s}}
-function serveFile(res,filePath){const abs=path.resolve(filePath);if(!abs.startsWith(path.resolve(ROOT)))return send(res,403,"Forbidden","text/plain; charset=utf-8");if(!fs.existsSync(abs))return send(res,404,"Not found","text/plain; charset=utf-8");const ext=path.extname(abs).toLowerCase();const types={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".wav":"audio/wav",".mp3":"audio/mpeg",".ogg":"audio/ogg",".m4a":"audio/mp4",".json":"application/json; charset=utf-8",".svg":"image/svg+xml",".png":"image/png"};const stat=fs.statSync(abs);res.writeHead(200,{"Content-Type":types[ext]||"application/octet-stream","Content-Length":stat.size});fs.createReadStream(abs).pipe(res)}
+function serveFile(res,filePath){const abs=path.resolve(filePath);if(!abs.startsWith(path.resolve(ROOT)))return send(res,403,"Forbidden","text/plain; charset=utf-8");if(!fs.existsSync(abs))return send(res,404,"Not found","text/plain; charset=utf-8");const ext=path.extname(abs).toLowerCase();const types={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".wav":"audio/wav",".mp3":"audio/mpeg",".ogg":"audio/ogg",".m4a":"audio/mp4",".json":"application/json; charset=utf-8",".svg":"image/svg+xml",".png":"image/png",".ico":"image/x-icon"};const stat=fs.statSync(abs);res.writeHead(200,{"Content-Type":types[ext]||"application/octet-stream","Content-Length":stat.size});fs.createReadStream(abs).pipe(res)}
 function parseBody(req,cb){let raw="";req.on("data",c=>raw+=c);req.on("end",()=>{try{cb(null,JSON.parse(raw||"{}"))}catch(e){cb(e)}})}
 function parseMultipart(req,boundary,onDone){const chunks=[];req.on("data",c=>chunks.push(c));req.on("end",()=>{const body=Buffer.concat(chunks),marker=Buffer.from("--"+boundary);let idx=0,file=null;while(true){const start=body.indexOf(marker,idx);if(start<0)break;const next=body.indexOf(marker,start+marker.length);if(next<0)break;const part=body.slice(start+marker.length+2,next-2);const sep=part.indexOf(Buffer.from("\r\n\r\n"));if(sep>=0){const head=part.slice(0,sep).toString("utf8"),content=part.slice(sep+4);const fn=head.match(/filename="([^"]*)"/i),ct=head.match(/Content-Type:\s*([^\r\n]+)/i);if(fn&&fn[1])file={filename:fn[1],type:ct?ct[1].trim():"application/octet-stream",data:content}}idx=next}onDone(file)})}
 function validEmail(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/i.test(v)}
@@ -172,9 +172,9 @@ const server=http.createServer(async (req,res)=>{
   if(u.pathname==="/api/voice/poll"&&req.method==="GET"){const room=String(u.searchParams.get("room")||"").toUpperCase(),peer=String(u.searchParams.get("peer")||"").slice(0,40);const r=voiceRooms.get(room);if(!r)return send(res,404,{error:"room_not_found"});r.members.set(peer,Date.now());const messages=r.messages.filter(m=>m.to===peer);r.messages=r.messages.filter(m=>m.to!==peer);for(const [k,t] of r.members)if(Date.now()-t>60000)r.members.delete(k);return send(res,200,{messages,peers:[...r.members.keys()].filter(x=>x!==peer)})}
   if(u.pathname==="/api/voice/leave"&&req.method==="POST"){return parseBody(req,(err,b)=>{const room=String(b?.room||"").toUpperCase(),peer=String(b?.peer||"").slice(0,40),r=voiceRooms.get(room);if(r){r.members.delete(peer);r.messages=r.messages.filter(m=>m.from!==peer&&m.to!==peer);if(!r.members.size&&Date.now()-r.createdAt>30000)voiceRooms.delete(room)}return send(res,200,{ok:true})})}
   if(u.pathname.startsWith("/audio/")){const name=path.basename(u.pathname.slice(7));return serveFile(res,path.join(DATA,name))}
-  if(u.pathname==="/"||u.pathname==="/index.html") { res.writeHead(302,{Location:"/foglabs"});res.end();return; }
-  if(u.pathname==="/vybex"||u.pathname==="/vybex/")return serveFile(res,path.join(PUBLIC,"index.html"));
-  if(u.pathname==="/foglabs"||u.pathname==="/foglabs/")return serveFile(res,path.join(PUBLIC,"foglabs.html"));
+  if(u.pathname==="/"||u.pathname==="/index.html")return serveFile(res,path.join(PUBLIC,"index.html"));
+  if(u.pathname==="/vybex"||u.pathname==="/vybex/")return serveFile(res,path.join(PUBLIC,"vybex.html"));
+  if(u.pathname==="/foglabs"||u.pathname==="/foglabs/")return serveFile(res,path.join(PUBLIC,"index.html"));
   if(u.pathname==="/foglabs.css")return serveFile(res,path.join(PUBLIC,"foglabs.css"));
   if(u.pathname==="/randomizer"||u.pathname==="/randomizer/")return serveFile(res,path.join(PUBLIC,"randomizer.html"));
   if(u.pathname==="/randomizer.js")return serveFile(res,path.join(PUBLIC,"randomizer.js"));
@@ -190,6 +190,7 @@ const server=http.createServer(async (req,res)=>{
   if(u.pathname==="/app.js")return serveFile(res,path.join(PUBLIC,"app.js"));
   if(u.pathname==="/styles.css")return serveFile(res,path.join(PUBLIC,"styles.css"));
   if(u.pathname==="/favicon.svg")return serveFile(res,path.join(PUBLIC,"favicon.svg"));
+  if(u.pathname==="/favicon.ico")return serveFile(res,path.join(PUBLIC,"favicon.ico"));
   if(u.pathname==="/vybex-logo.png")return serveFile(res,path.join(PUBLIC,"vybex-logo.png"));
   send(res,404,"Not found","text/plain; charset=utf-8");
 });
@@ -206,12 +207,12 @@ server.on("error",err=>{
   }else console.error(err);
 });
 server.listen(ACTIVE_PORT,"0.0.0.0",()=>{
-  const landingUrl=`http://localhost:${ACTIVE_PORT}/foglabs`;
+  const landingUrl=`http://localhost:${ACTIVE_PORT}/`;
   console.log(`FogLabs attivo: ${landingUrl}`);
   console.log(`VYBEX si apre dalla home FogLabs: http://localhost:${ACTIVE_PORT}/vybex`);
   console.log(`Nametag Creator: http://localhost:${ACTIVE_PORT}/nametag`);
   console.log(`MineWiki Cubiomes: http://localhost:${ACTIVE_PORT}/minewiki`);
-  console.log(`Da altri dispositivi in LAN: http://IP-DEL-PC:${ACTIVE_PORT}/foglabs`);
+  console.log(`Da altri dispositivi in LAN: http://IP-DEL-PC:${ACTIVE_PORT}/`);
   if(process.platform==="win32" && process.env.NO_BROWSER!=="1"){
     try { const {spawn}=require("child_process"); const browser=spawn("cmd.exe",["/c","start","",landingUrl],{detached:true,stdio:"ignore",windowsHide:true}); browser.unref(); } catch {}
   }

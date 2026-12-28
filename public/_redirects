@@ -1,0 +1,11 @@
+# Clean routes for static hosting
+/foglabs /index.html 200
+/foglabs/ /index.html 200
+/vybex /vybex.html 200
+/vybex/ /vybex.html 200
+/randomizer /randomizer.html 200
+/randomizer/ /randomizer.html 200
+/nametag /nametag.html 200
+/nametag/ /nametag.html 200
+/minewiki /minewiki.html 200
+/minewiki/ /minewiki.html 200

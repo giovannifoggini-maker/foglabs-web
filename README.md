@@ -6,7 +6,7 @@ VYBEX è una piattaforma locale di test per audio, DJ, radio e funzioni communit
 
 1. Installa Node.js se non lo hai già.
 2. Avvia `start.bat` oppure esegui `node server.js`.
-3. Il browser apre prima la home dell’ecosistema FogLabs (`/foglabs`). Se la porta 3100 è occupata, il server prova automaticamente le porte successive fino alla 3110: usa l’indirizzo esatto stampato nella console. VYBEX si apre scegliendo la relativa scheda, oppure da `/vybex`.
+3. Il browser apre direttamente la home principale FogLabs (`/`). Se la porta 3100 è occupata, il server prova automaticamente le porte successive fino alla 3110: usa l’indirizzo esatto stampato nella console. VYBEX si apre scegliendo la relativa scheda, oppure da `/vybex`.
 
 Non è necessario pubblicare il sito online.
 
