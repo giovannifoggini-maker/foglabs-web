@@ -29,3 +29,33 @@ body{color:#e8eef4;background:linear-gradient(180deg,#0c131b,#080d13 72%)}
 .mw-bottom{border-top-color:rgba(164, 184, 204,.15)}
 .mw-footer{border-top-color:rgba(164, 184, 204,.14)}
 .mw-footer a{color:#9fc1dc}
+
+
+/* MineWiki / restrained FogLabs UI */
+body{background:#0b1118;color:#e5ebf0}
+.mw-ambient,.mw-orb{display:none!important}
+.mw-header{border-bottom-color:rgba(174,190,205,.14)}
+.mw-brand small{color:#91a0ad}
+.mw-header nav a{color:#b7c3cd}
+.mw-eyebrow{color:#9eafbe;letter-spacing:.13em}
+.mw-eyebrow span{background:#8da8bd;box-shadow:none}
+.mw-copy h1{font-weight:700;letter-spacing:-.045em}
+.mw-copy h1 span{background:none;color:#a8c0d3;-webkit-text-fill-color:initial}
+.mw-lead{color:#aeb9c3}
+.mw-tags span{border-radius:6px;background:#111a23;border-color:#344453;color:#c2cdd6}
+.mw-button{border-radius:8px;box-shadow:none;transition:background .16s,border-color .16s}
+.mw-button:hover{transform:none;filter:none}
+.mw-primary{background:#b4c2cd;color:#101923}
+.mw-primary:hover{background:#d0d9e0}
+.mw-secondary{background:#121d27;border-color:#3a4b5a;color:#d3dce4}
+.mw-art{height:320px;background:#101923;border:1px solid #344453;border-radius:14px}
+.mw-ring,.mw-art-label{display:none!important}
+.mw-cube{width:132px;height:132px;border-radius:12px;background:#b8c5cf;border:1px solid #d5dce2;box-shadow:none;color:#152331;font-size:66px;transform:none}
+.mw-cube span{transform:none;text-shadow:none}
+.mw-info-grid{gap:12px}
+.mw-panel{border-color:#2d3b48;border-radius:12px;background:#111a23;box-shadow:none}
+.mw-panel-icon{border-radius:8px;background:#192632;color:#9eb4c6}
+.mw-panel p{color:#a2afb9}
+.mw-bottom{border-top-color:rgba(174,190,205,.14)}
+.mw-footer{border-top-color:rgba(174,190,205,.14)}
+.mw-footer a{color:#a8c0d3}

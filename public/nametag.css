@@ -15,3 +15,56 @@
 .nt-panel,.nt-results-panel,.nt-config-panel{box-shadow:none}
 .nt-button-primary{background:linear-gradient(115deg,#d6e0e8,#5f9ac2)!important;color:#08131d!important;box-shadow:none!important}
 .nt-name-card{box-shadow:none}
+
+
+/* Nametag Creator / consistent FogLabs professional theme */
+body{background:#0b1118;color:#e5ebf0}
+.ambient,.nt-hero-orbit,.nt-orbit,.nt-star{display:none!important}
+.nt-header{border-bottom-color:rgba(174,190,205,.14)}
+.nt-brand small{color:#91a0ad}
+.nt-nav a{border-radius:8px;color:#b7c3cd}
+.nt-nav a:hover{background:#192733}
+.nt-nav .nt-nav-primary{background:#15212c;border-color:#3a4b5a;color:#dce5ec}
+.nt-hero{padding:45px 0 32px}
+.nt-eyebrow,.nt-kicker{color:#9eafbe;letter-spacing:.13em}
+.nt-eyebrow span{background:#8da8bd;box-shadow:none}
+.nt-hero h1{font-weight:700;letter-spacing:-.045em}
+.nt-hero h1 span{background:none;color:#a8c0d3;-webkit-text-fill-color:initial}
+.nt-lead{color:#aeb9c3}
+.nt-pills span{border-radius:6px;background:#111a23;border-color:#344453;color:#c2cdd6}
+.nt-hero-aside{min-height:160px;padding:18px;border:1px solid #344453;border-radius:13px;background:#101923;display:flex;flex-direction:column;justify-content:space-between;color:#91a3b2;font-size:10px;letter-spacing:.14em;font-weight:700}
+.nt-hero-aside strong{font-size:42px;letter-spacing:-.05em;color:#bdc9d2;font-weight:650}
+.nt-workspace{gap:14px}
+.nt-panel{border-radius:13px;background:#111a23;border:1px solid #2d3b48;box-shadow:none}
+.nt-panel h2{font-weight:680}
+.nt-field>span{color:#b3c0ca}
+.nt-field select,.nt-field input{background:#0d151e;border-color:#344453;border-radius:8px;color:#e5ebf0}
+.nt-field select:focus,.nt-field input:focus{border-color:#7892a7;box-shadow:0 0 0 3px rgba(120,146,167,.12)}
+.nt-checks label{color:#c2cdd6}
+.nt-checks input,.nt-slider input{accent-color:#91a9bc}
+.nt-slider>span{color:#c2cdd6}
+.nt-slider output{color:#a8c0d3}
+.nt-button{border-radius:8px;box-shadow:none;transition:background .15s,border-color .15s}
+.nt-button:hover{transform:none;filter:none}
+.nt-button-primary{background:#b4c2cd;color:#101923}
+.nt-button-primary:hover{background:#d0d9e0}
+.nt-button-secondary,.nt-button-quiet{background:#121d27;border-color:#3a4b5a;color:#d3dce4}
+.nt-button-secondary:hover,.nt-button-quiet:hover{background:#192733}
+.nt-text-button{color:#a8c0d3}
+.nt-results-panel{top:12px}
+.nt-result-count{border-radius:6px;background:#192632;border-color:#354858;color:#bdcad4}
+.nt-results-intro{color:#9eabb7}
+.nt-name-card{border-radius:9px;background:#121d27;border-color:#344453}
+.nt-name-card:hover{background:#192733;border-color:#61798d}
+.nt-name-value{font-weight:680}
+.nt-mini-button{border-radius:7px;background:#0d151e;border-color:#344453}
+.nt-mini-button:hover,.nt-mini-button.is-favorite{background:#1b2a37;border-color:#61798d;color:#d3e0e9}
+.nt-empty{border-radius:10px;border-color:#3a4b5a}
+.nt-empty>span{color:#a8c0d3}
+.nt-empty strong{color:#e0e7ed}
+.nt-tabs{border-radius:8px;background:#0d151e;border-color:#344453}
+.nt-tab{border-radius:6px}
+.nt-status{color:#9eabb7}
+.nt-footer{border-top-color:rgba(174,190,205,.14);color:#8999a7}
+.nt-footer a{color:#a8c0d3}
+@media(max-width:760px){.nt-hero-aside{min-height:110px}.nt-hero-aside strong{font-size:32px}.nt-results-panel{position:static}}

@@ -73,3 +73,95 @@ body{background:linear-gradient(180deg,#0c131b 0%,#080d13 58%,#090f16 100%);colo
 .closing-banner{border-radius:22px}
 .fog-modal-card{border-radius:26px}
 @media(max-width:660px){.project-card{border-radius:18px}.closing-banner{border-radius:19px}.button{border-radius:13px}}
+
+
+/* FOGLABS / PROFESSIONAL SYSTEM — restrained industrial blue & silver */
+:root{
+  --bg:#0b1118;--surface:#121b25;--border:rgba(174,190,205,.17);
+  --text:#e7edf2;--muted:#9aa9b7;--blue:#8eabc3;--silver:#c4cdd5;
+  --max:1160px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{background:#0b1118;color:var(--text);line-height:1.55}
+.ambient{display:none!important}
+.site-header{height:76px;border-bottom:1px solid rgba(174,190,205,.14)}
+.wordmark-copy small{color:#91a0ad;letter-spacing:.13em}
+.site-nav{color:#b4c0ca;gap:25px}
+.nav-vybex{border-radius:8px;background:#15212c;border-color:#344757;color:#dce5ec;padding:9px 14px}
+.nav-vybex:hover{border-color:#71899d;transform:none;background:#1a2936}
+.hero{min-height:520px;padding:64px 0 58px;grid-template-columns:1.08fr .92fr;gap:54px}
+.eyebrow,.section-kicker{color:#9eafbe;letter-spacing:.13em;font-size:10px}
+.eyebrow{padding:7px 10px;border:1px solid #344655;border-radius:6px;background:#111b25}
+.eyebrow-dot,.live-dot{background:#8da8bd;box-shadow:none}
+.hero h1{font-size:clamp(42px,5vw,66px);font-weight:720;letter-spacing:-.045em;line-height:1.07;margin:22px 0 18px}
+.hero h1 span,.section-heading h2 span,.projects-heading h2 span,.closing-banner h2 span{background:none;color:#a8c0d3;-webkit-text-fill-color:initial}
+.hero-lead{font-size:15px;line-height:1.75;color:#aeb9c3;max-width:530px}
+.button{min-height:44px;padding:0 16px;border-radius:8px;font-size:12px;font-weight:700;transition:background .16s ease,border-color .16s ease}
+.button:hover{transform:none;filter:none}
+.button-primary{background:#b4c2cd;color:#101923;box-shadow:none}
+.button-primary:hover{background:#d0d9e0}
+.button-quiet{background:#121d27;border:1px solid #3a4b5a;color:#d3dce4}
+.button-quiet:hover{background:#192733;border-color:#62798d}
+.hero-footnote{font-size:10px;letter-spacing:.035em;color:#8998a6}
+.hero-art{height:auto;min-height:350px;display:grid;place-items:stretch;transform:none;margin:0;}
+.identity-panel{min-height:345px;padding:17px 19px 14px;border:1px solid #344453;border-radius:16px;background:#101923;display:grid;grid-template-rows:auto 1fr auto;}
+.identity-panel-head,.identity-panel-foot{display:flex;justify-content:space-between;gap:12px;color:#8999a8;font-size:9px;letter-spacing:.14em;font-weight:700}
+.identity-panel-head{padding-bottom:12px;border-bottom:1px solid rgba(174,190,205,.13)}
+.identity-logo{display:grid;place-items:center;min-height:245px;padding:12px}
+.identity-logo img{display:block;width:min(100%,260px);height:auto;object-fit:contain;filter:none}
+.identity-panel-foot{padding-top:12px;border-top:1px solid rgba(174,190,205,.13);color:#9aabb9}
+.capability-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(174,190,205,.14);border-bottom:1px solid rgba(174,190,205,.14);}
+.capability-strip span{padding:16px 12px;text-align:center;color:#91a1af;font-size:10px;font-weight:700;letter-spacing:.12em;border-right:1px solid rgba(174,190,205,.12)}
+.capability-strip span:last-child{border-right:0}
+.vision-section{padding:86px 0 78px;column-gap:65px;row-gap:24px}
+.section-heading h2,.projects-heading h2{font-weight:680;letter-spacing:-.035em}
+.vision-text{font-size:14px;line-height:1.8;color:#a6b2bd;margin-top:27px}
+.principles{gap:12px;margin-top:8px}
+.principle{min-height:126px;padding:18px;border:1px solid #2d3b48;border-radius:12px;background:#111a23;}
+.principle-number{font-variant-numeric:tabular-nums;color:#8da9bf;font-size:10px}
+.principle h3{font-size:14px;font-weight:680;margin-bottom:6px}
+.principle p{font-size:12px;color:#9eabb7}
+.principle-icon{color:#849eb2;font-size:15px}
+.projects-section{padding:64px 0 82px;border-top:1px solid rgba(174,190,205,.13)}
+.projects-heading{margin-bottom:24px}
+.projects-heading>p{color:#9daab6;font-size:12px}
+.project-grid{gap:13px}
+.project-card{min-height:290px;padding:19px;border-radius:13px;border:1px solid #2c3b48;background:#111a23;box-shadow:none;transition:border-color .16s ease,background .16s ease}
+.project-card:hover{transform:none;border-color:#60788c;background:#15212c}
+.project-icon{width:46px;height:46px;border-radius:9px;background:#192632;border-color:#354858}
+.project-icon img{border-radius:5px}
+.project-status{font-size:9px;letter-spacing:.08em}
+.status-live{color:#a7bac8}
+.status-live i{background:#8da8bd}
+.status-soon{border-radius:5px;color:#a7b3bd;border-color:#3a4b59;padding:5px 7px}
+.project-content{padding-top:32px}
+.project-type{font-size:9px;letter-spacing:.12em;color:#8fa9bd}
+.project-content h3{font-size:20px;font-weight:680;letter-spacing:-.025em}
+.project-content>p:not(.project-type){font-size:12px;color:#a2afb9;line-height:1.65}
+.project-link{border-top:1px solid rgba(174,190,205,.14);padding-top:11px;font-size:11px;color:#cad5dd}
+.project-link:hover{color:#fff}
+.closing-banner{gap:20px;padding:23px 25px;border:1px solid #354858;border-radius:14px;background:#111b25;margin-bottom:66px}
+.closing-mark{flex-basis:54px;width:54px;height:54px}
+.closing-banner h2{font-weight:680;letter-spacing:-.03em}
+.closing-banner>div:nth-child(2)>p:last-child{color:#9eabb7}
+.site-footer{border-top:1px solid rgba(174,190,205,.14);padding-top:19px}
+.footer-brand{font-weight:750}.footer-brand span{color:#91a9bc}
+.site-footer>p,.site-footer>small{color:#7f8e9b}.footer-links{color:#aab7c2}
+@media(max-width:900px){.hero{gap:24px}.hero-art{min-height:300px}.identity-panel{min-height:300px}.identity-logo{min-height:205px}}
+@media(max-width:660px){
+ .site-header,.page-shell,.site-footer{width:calc(100% - 32px)}
+ .site-header{min-height:72px;height:auto;padding:12px 0}
+ .hero{padding:45px 0 34px;grid-template-columns:1fr;gap:24px}
+ .hero h1{font-size:clamp(40px,10vw,54px)}
+ .hero-art{min-height:0;margin:0}
+ .identity-panel{min-height:260px;padding:14px}
+ .identity-logo{min-height:190px}.identity-logo img{width:min(100%,220px)}
+ .capability-strip{grid-template-columns:1fr 1fr}
+ .capability-strip span{border-bottom:1px solid rgba(174,190,205,.12)}
+ .capability-strip span:nth-child(2){border-right:0}
+ .capability-strip span:nth-child(n+3){border-bottom:0}
+ .vision-section{padding:62px 0 52px}
+ .projects-section{padding:48px 0 58px}
+ .project-card{min-height:260px}
+ .closing-banner{padding:19px;margin-bottom:48px}
+}

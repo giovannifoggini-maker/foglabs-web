@@ -14,3 +14,34 @@
 .hero h1 span{background:linear-gradient(100deg,#e0e7ed,#81afd1)!important;background-clip:text!important;-webkit-background-clip:text!important}
 .primary-btn{background:linear-gradient(115deg,#d6e0e8,#5f9ac2)!important;color:#08131d!important;box-shadow:none!important}
 .tool-card,.info-card{box-shadow:none}
+
+
+/* Randomizer / consistent FogLabs professional theme */
+html,body{background:#0b1118;color:#e5ebf0}
+.ambient{display:none!important}
+.sitebar{border-bottom-color:rgba(174,190,205,.14)}
+.brand small{color:#91a0ad}
+.crumb{color:#94a4b2}
+.back-link{border:1px solid #3a4b5a;border-radius:8px;background:#121d27;color:#d3dce4}
+.back-link:hover{background:#192733}
+.page-wrap{padding-top:38px}
+.eyebrow{color:#9eafbe;letter-spacing:.13em}
+.live-dot{background:#8da8bd;box-shadow:none}
+.hero h1{font-weight:700;letter-spacing:-.045em}
+.hero h1 span{background:none;color:#a8c0d3;-webkit-text-fill-color:initial}
+.hero-title-line p,.intro{color:#aeb9c3}
+.hero-icon{border-radius:10px;background:#192632;border:1px solid #354858;box-shadow:none;transform:none}
+.tool-card,.info-card{background:#111a23;border:1px solid #2d3b48;border-radius:13px;box-shadow:none}
+.tool-head{border-bottom-color:rgba(174,190,205,.13)}
+.status-pill,.length-pill{border-radius:6px;background:#192632;border:1px solid #354858;color:#bdcad4}
+.field-label{color:#c3ced7}
+.input-wrap input,.result-input{background:#0d151e;border:1px solid #344453;color:#e5ebf0;border-radius:8px;box-shadow:none}
+.input-wrap input:focus,.result-input:focus{border-color:#7892a7;box-shadow:0 0 0 3px rgba(120,146,167,.12)}
+.primary-btn{background:#b4c2cd;color:#101923;border-radius:8px;box-shadow:none}
+.primary-btn:hover{background:#d0d9e0;transform:none}
+.secondary-btn,.copy-btn{background:#121d27;color:#d3dce4;border:1px solid #3a4b5a;border-radius:8px;box-shadow:none}
+.secondary-btn:hover,.copy-btn:hover{background:#192733;transform:none}
+.info-icon{background:#192632;color:#9eb4c6;border-radius:8px}
+.info-card p,.field-hint,.status-text{color:#9eabb7}
+.site-footer{border-top-color:rgba(174,190,205,.14);color:#8e9eac}
+.site-footer a{color:#b4c4d0}
