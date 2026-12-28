@@ -176,6 +176,7 @@ const server=http.createServer(async (req,res)=>{
   if(u.pathname==="/vybex"||u.pathname==="/vybex/")return serveFile(res,path.join(PUBLIC,"vybex.html"));
   if(u.pathname==="/foglabs"||u.pathname==="/foglabs/")return serveFile(res,path.join(PUBLIC,"index.html"));
   if(u.pathname==="/foglabs.css")return serveFile(res,path.join(PUBLIC,"foglabs.css"));
+  if(u.pathname==="/foglabs-refinement.css")return serveFile(res,path.join(PUBLIC,"foglabs-refinement.css"));
   if(u.pathname==="/randomizer"||u.pathname==="/randomizer/")return serveFile(res,path.join(PUBLIC,"randomizer.html"));
   if(u.pathname==="/randomizer.js")return serveFile(res,path.join(PUBLIC,"randomizer.js"));
   if(u.pathname==="/randomizer.css")return serveFile(res,path.join(PUBLIC,"randomizer.css"));
